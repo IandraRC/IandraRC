@@ -44,20 +44,6 @@
 
 </div>
 
-## ⭐ Featured
-
-| Project | What it is |
-|---|---|
-| 📰 **[IDV News](https://idvnews.com.br)** | News portal I design, build, publish and maintain: public site, dashboard and automations |
-| 🐍 **[Python-3](https://github.com/IandraRC/Python-3)** | Python studies and practical exercises |
-| 🧪 **[QA](https://github.com/IandraRC/QA)** | Studies and projects focused on software quality and testing |
-| 🤖 **[IC-2018](https://github.com/IandraRC/IC-2018)** | Scientific initiation project in high school: I programmed a robot and an elevator |
-| 🎨 **[HTML5-E-CSS3](https://github.com/IandraRC/HTML5-E-CSS3)** | My path learning HTML and CSS, building styled pages |
-
-<div align="center">
-  <a href="https://github.com/IandraRC?tab=repositories"><img src="https://img.shields.io/badge/See%20all%20repositories-FF00FF?style=for-the-badge&logo=github&logoColor=white"/></a>
-</div>
-
 ## 📊 GitHub stats
 
 <div align="center">
