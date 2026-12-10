@@ -2,6 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF00FF,100:7A007A&height=120&section=header&text=Iandra%20Cauzzo&fontSize=40&fontColor=ffffff&desc=Creator%20of%20IDV%20News%20%C2%B7%20AI%20for%20content%20creation&descSize=16&descAlignY=72" alt="Iandra Cauzzo"/>
 
+<a href="https://idvnews.com.br"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=8B949E&center=true&vCenter=true&width=640&lines=Building+IDV+News+from+design+to+publishing;AI+applied+to+content+creation;Automating+newsroom+workflows+with+AI+agents" alt="Typing animation"/></a>
+
+
 <a href="mailto:iandracauzzo1@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://linkedin.com/in/iandra-cauzzo-49368521b/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://idvnews.com.br"><img src="https://img.shields.io/badge/IDV%20News-6D28D9?style=for-the-badge&logo=rss&logoColor=white"/></a>
