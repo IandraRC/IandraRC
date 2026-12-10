@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,50:B300B3,100:4D004D&height=190&section=header&text=Iandra%20Cauzzo&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Creator%20of%20IDV%20News%20%C2%B7%20Artificial%20Intelligence%20for%20content&descSize=18&descAlignY=58" alt="Iandra Cauzzo banner"/>
 
 <a href="https://idvnews.com.br">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Building+IDV+News+from+design+to+publishing;AI+applied+to+content+creation;Automating+newsroom+workflows+with+AI+agents" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Building+IDV+News+from+design+to+publishing;AI+applied+to+content+creation;Automating+newsroom+workflows+with+AI+agents" alt="Typing animation"/>
 </a>
 
 <br/>
