@@ -48,16 +48,13 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=IandraRC&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=FF00FF&icon_color=FF00FF&text_color=ffffff&ring_color=FF00FF"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IandraRC&layout=compact&langs_count=7&hide_border=true&bg_color=0d1117&title_color=FF00FF&text_color=ffffff"/>
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=IandraRC&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=FF00FF&icon_color=FF00FF&text_color=ffffff&ring_color=FF00FF"/>
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=IandraRC&layout=compact&langs_count=7&hide_border=true&bg_color=0d1117&title_color=FF00FF&text_color=ffffff"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=IandraRC&hide_border=true&background=0d1117&ring=FF00FF&fire=FF00FF&currStreakLabel=FF00FF&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=aaaaaa" alt="GitHub streak"/>
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=IandraRC&theme=radical&no-frame=true&row=1&column=7" alt="Trophies"/>
 
 </div>
 
