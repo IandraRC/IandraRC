@@ -8,11 +8,9 @@
 
 <br/>
 
-<a href="mailto:iandracauzzo1@gmail.com"><img src="https://img.shields.io/badge/Email-FF00FF?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/iandra-cauzzo-49368521b/"><img src="https://img.shields.io/badge/LinkedIn-FF00FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://idvnews.com.br"><img src="https://img.shields.io/badge/IDV%20News-FF00FF?style=for-the-badge&logo=rss&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Campinas-BR-FF00FF?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=IandraRC&style=for-the-badge&color=FF00FF&label=PROFILE+VIEWS"/>
+<a href="mailto:iandracauzzo1@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/iandra-cauzzo-49368521b/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://idvnews.com.br"><img src="https://img.shields.io/badge/IDV%20News-6D28D9?style=for-the-badge&logo=rss&logoColor=white"/></a>
 
 </div>
 
