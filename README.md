@@ -60,7 +60,7 @@
 
 ## 🎮 Fun facts
 
-<img align="right" width="138" height="138" src="Eu.png"/>
+<img align="right" width="90" height="90" src="Eu.png"/>
 
 I love games! You can also find me here:
 
